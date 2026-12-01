@@ -1,0 +1,21 @@
+Order Id,Days for shipping (real),Days for shipment (scheduled),Late_delivery_risk,Shipping Mode,Delivery Status,Order Region,Market,Customer Segment,Sales
+100001,2,3,0,Standard Class,Advance shipping,Western Europe,Europe,Consumer,125.50
+100002,5,4,1,Second Class,Late delivery,Central America,Latin America,Corporate,240.00
+100003,1,2,0,First Class,Advance shipping,Western Europe,Europe,Consumer,89.99
+100004,4,4,0,Standard Class,Shipping on time,South Asia,Asia Pacific,Home Office,310.25
+100005,6,2,1,Same Day,Late delivery,East Africa,Africa,Consumer,75.00
+100006,3,3,0,Second Class,Shipping on time,Western Europe,Europe,Corporate,450.00
+100007,7,4,1,Standard Class,Late delivery,South America,Latin America,Consumer,199.95
+100008,2,2,0,First Class,Shipping on time,East Asia,Asia Pacific,Home Office,59.50
+100009,5,3,1,Second Class,Late delivery,Middle East,Middle East,Consumer,520.00
+100010,1,3,0,Same Day,Advance shipping,North America,USCA,Corporate,135.75
+100011,4,3,1,Standard Class,Late delivery,South Asia,Asia Pacific,Consumer,220.00
+100012,3,4,0,Second Class,Advance shipping,Western Europe,Europe,Home Office,180.40
+100013,2,2,0,Standard Class,Shipping on time,East Africa,Africa,Consumer,92.00
+100014,8,5,1,Standard Class,Late delivery,South America,Latin America,Corporate,640.00
+100015,3,2,1,First Class,Late delivery,North America,USCA,Consumer,155.25
+100016,1,1,0,Same Day,Shipping on time,East Asia,Asia Pacific,Corporate,305.00
+100017,4,5,0,Second Class,Advance shipping,Middle East,Middle East,Home Office,115.00
+100018,6,4,1,Standard Class,Late delivery,Central America,Latin America,Consumer,275.80
+100019,2,3,0,First Class,Advance shipping,Western Europe,Europe,Corporate,410.00
+100020,5,5,0,Standard Class,Shipping on time,South Asia,Asia Pacific,Consumer,99.99
