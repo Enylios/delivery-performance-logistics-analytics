@@ -20,4 +20,4 @@ Optional analysis fields:
 - `Market`
 - `Customer Segment`
 
-A 500-row synthetic sample is included at `data/sample_delivery_data.csv` for testing the dashboard. It is under GitHub's 25 MB file limit, but it is not real DataCo data and must not be used as evidence in the research paper. The original raw CSV is excluded from version control because of its size and dataset licensing/redistribution terms. The Streamlit app also allows uploading the original file directly.
+A 10,000-row synthetic sample is included at `data/sample_delivery_data.csv` for testing the dashboard. It is under GitHub's 25 MB file limit, but it is not real DataCo data and must not be used as evidence in the research paper. The original raw CSV is excluded from version control because of its size and dataset licensing/redistribution terms. The Streamlit app also allows uploading the original file directly.
