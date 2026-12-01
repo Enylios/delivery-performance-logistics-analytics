@@ -1,0 +1,1 @@
+Place the downloaded source CSV here and name it DataCoSupplyChainDataset.csv. See ../docs/DATASET_GUIDE.md. The raw dataset is excluded from Git by .gitignore; check redistribution rights before sharing it.
