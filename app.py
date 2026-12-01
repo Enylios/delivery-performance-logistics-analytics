@@ -22,8 +22,8 @@ if df is None:
     try:
         df = pd.read_csv("data/DataCoSupplyChainDataset.csv", encoding="latin1")
     except FileNotFoundError:
-        st.info("Upload the dataset CSV in the sidebar, or place it at data/DataCoSupplyChainDataset.csv. See docs/DATASET_GUIDE.md.")
-        st.stop()
+        df = pd.read_csv("data/sample_delivery_data.csv", encoding="utf-8")
+        st.sidebar.info("Using the included 500-row synthetic demo dataset. Upload the original dataset for real research findings.")
 
 missing = [c for c in REQUIRED if c not in df.columns]
 if missing:
