@@ -2,22 +2,20 @@
 
 A Python and Streamlit project for exploring delivery timeliness and logistics performance in a supply-chain dataset.
 
-## What it includes
-- Interactive Streamlit dashboard for delivery outcomes, delay distributions, shipping modes, regions, markets, and customer segments.
-- Batch analysis script that writes KPI summary CSVs to `outputs/`.
-- Research paper draft in Markdown and PDF.
-- Dataset download and placement guide.
+## Included
+- Interactive Streamlit dashboard (`app.py`)
+- Reproducible batch analysis (`analysis.py`)
+- Small illustrative CSV sample at `data/sample_delivery_data.csv`
+- Dataset download guide at `docs/DATASET_GUIDE.md`
+- Research paper in Markdown
 
-## Dataset setup
-Download the **DataCo Supply Chain Dataset** from the source provided in the project brief:
+## Dataset options
+The repository includes a **20-row illustrative sample dataset** so the dashboard can be tested immediately. These rows are synthetic demonstration data, not observations from the original DataCo dataset, and must not be used as empirical research findings.
 
+For actual analysis, download the full DataCo Supply Chain Dataset from the source supplied in the project brief:
 https://drive.google.com/file/d/1RyHvfQcwuT-mIA_UVRJtNnPIpN07oKZ-/view
 
-Save the CSV as `DataCoSupplyChainDataset.csv` inside `data/`. The expected path is:
-
-`data/DataCoSupplyChainDataset.csv`
-
-The raw dataset is intentionally excluded from Git by `.gitignore`. Check the source's terms before redistributing it. You can also upload the CSV through the dashboard sidebar. See [Dataset Guide](docs/DATASET_GUIDE.md).
+Save it as `data/DataCoSupplyChainDataset.csv`. The full raw dataset is excluded from Git because of its size and dataset redistribution/licensing considerations. You can also upload a CSV through the dashboard.
 
 ## Run locally
 ```bash
@@ -28,7 +26,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Run the batch analysis after placing the dataset:
+Run batch analysis on the full dataset:
 ```bash
 python analysis.py
 ```
@@ -39,7 +37,7 @@ python analysis.py
 - Zero: on schedule
 - Negative: early
 
-The observed delay rate is the share of records where `delay_gap > 0`. The dataset's `Late_delivery_risk` field is analysed separately rather than assumed to equal observed delay.
+The observed delay rate is the share of records where `delay_gap > 0`. The dataset's `Late_delivery_risk` field is analysed separately.
 
 ## Project structure
 ```
@@ -48,8 +46,8 @@ analysis.py
 requirements.txt
 README.md
 RESEARCH_PAPER.md
-RESEARCH_PAPER.pdf
 data/
+  sample_delivery_data.csv
   README.txt
 docs/
   DATASET_GUIDE.md
@@ -57,7 +55,4 @@ outputs/
 ```
 
 ## Research integrity
-The paper is a structured draft. Numerical findings are not fabricated; populate the results section by running the analysis on the source dataset. Do not publish direct identifiers or redistribute source data without permission.
-
-## License
-Add a license only after deciding which terms apply to your original code and documentation. Dataset rights remain governed by the dataset source.
+The sample CSV is synthetic and intended only for testing the application. Use the original dataset for research findings. Do not invent results or redistribute source data without permission.
