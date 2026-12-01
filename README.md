@@ -10,7 +10,7 @@ A Python and Streamlit project for exploring delivery timeliness and logistics p
 - Research paper in Markdown
 
 ## Dataset options
-The repository includes a **20-row illustrative sample dataset** so the dashboard can be tested immediately. These rows are synthetic demonstration data, not observations from the original DataCo dataset, and must not be used as empirical research findings.
+The repository includes a **500-row synthetic sample dataset** so the dashboard can be tested immediately. These rows are synthetic demonstration data, not observations from the original DataCo dataset, and must not be used as empirical research findings.
 
 For actual analysis, download the full DataCo Supply Chain Dataset from the source supplied in the project brief:
 https://drive.google.com/file/d/1RyHvfQcwuT-mIA_UVRJtNnPIpN07oKZ-/view
